@@ -1,12 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>MY Website</title>
+   <style>
+    * {
+      box-sizing: border-box;
+      margin:0;
+      padding:0;
+      font-family: 'Segoe UI', Tahome, Geneva, Verdana, sans-serif;
+    }
+    
+
+    body {
+      background-color: #f9f9fb;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+
+    /* Header Section */
+    header{
+      background-color: #e6dcf8;
+      border-radius: 8px;
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #3d2c5e
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #6b5e82
+      font-size: 0.9rem;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #d6e7f7;
+      border-radius: 8px;
+      padding:  15px 20px;
+      text-align: center;
+      color: #2c4a66;
+      font-size: 1.05rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2c4a66;
+      margin: 0 8px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Content Area */
+    main {
+      text-align: center;
+      padding: 20px 0;
+      display: flex;
+      flex-direction: column;
+      align-item: center;
+      gap: 15px;
+    }
+
+    main h2 {
+      color: #1f1f1f;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    /* Main Picture Placeholder */
+    .image-placeholder {
+       background-color: #e6dcf8
+       border-radius: 8px;
+       width: 75%
+       padding: 35px 20px;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       justify-content: center;
+       gap: 10px;
+       color: #5c438a;
+    }
+
+    .image-placeholder svg {
+       width: 28px;
+       height:28px;
+       stroke: #5c438a;
+       fill: none;
+       stroke-width: 2;
+    }
+
+    .description {
+        color: #666;
+        font-size: 0.9rem;
+        margin-top: 5px
+    }
+
+    /* Bottom Two-Column Sections */
+    .bottom-sections {
+       display: flex;
+       gap: 16px;
+       width: 100%;
+    }
+
+    .section-box {
+       flex: 1;
+       border-radius: 8px;
+       padding: 25px 20px;
+       text-align: center;
+    }
+
+    .section-1 {
+      background-color: #dff0e2;
+    }
+
+    .section-2 {
+      background-color: #fae6d1;
+    }
+
+    .section-box h3 {
+      color: #1f1f1f;
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 6px
+    }
+
+    .section-box p {
+       color: #666;
+       font-size: 0.85rem;
+    }
+
+    /* Responsive adjustment for small screens */
+    @media (max-width: 600px) {
+      .image-placeholder {
+        width: 100%;
+      }
+      .bottom-sections {
+        flex-direction: column;
+      }
+    }
+</style>
 </head>
 <body>
-    <h1>Hello World!</h1>
-    <p>Welcome to my first HTML page.</p>
-</body>
-</html>
+
+  <div class="container">
+    <!-- Header -->
+    <header>
+     <h1>MY Website</h1>
+     <p>Logo / All About Technology</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="#home">Home</a> |
+      <a href="#technology">Technology</a> |
+      <a href="#all about technology>All about technology</a> |
+      <a href="9739766644">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+    <h2><i>WELCOME TO MY WEBSITE</i></h2>
+    <p class="subtitle">Main heading and introduction</p>
+
+    <div class="image-placeholder">
+      <!-- Simple Image Icon -->
+      <svg viewBox="0 0 24 24"
+        <rect x="3" y="3" width="10" height"15" rx="2" ry="2"></rect>
+        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+        <polyline points="21 15 16 10 5 21"></polyline>
+      </svg>
+          
+     </div>
+      <img src="Gemini_Generated_Image_m6wsm4m6wsm4m6ws.png" alt="All About Technology">
+
+     
+
+     <p class="description">Short description about the website</p>
+     </main>
+
+     <!-- Bottom Sections -->   
+     <div class="bottom-sections"
+       <section class+"section-box section-1">
+         <h3>Section 1</h3>
+         <p>Technology shapes almost every part of our daily routine—from waking up to a phone alarm to paying bills or getting around town. It saves time, connects people, and makes everyday tasks much faster</p>
+       </section>
+
+       <section class+"section-box section-2">
+         <h3>Section 2</h3>
+         <p>Useful resources and links</p>
+         <a href="https://youtu.be/aryKsus2BZo" target="_blank">Watch Video 1</a>
+         <a href="https://youtu.be/YbARkFqcAWw" target="_blank">Watch Video 2</a>
+          <a href="https://wordwall.net/resource/30924799/angielski/technology-quiz-for-kids" target="_blank">Quiz Time</a>
+
+         <img src="Technology Three Scenes.gif" alt="Description of the GIF" width="300" height="200">
+       </section>
+      </div>
+     </div>
+
+     </body>
+     </html>
+
+
+     
+     
+
+
+    
